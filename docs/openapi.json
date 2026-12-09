@@ -536,7 +536,12 @@
       },
       "UserInput": {
         "type": "object",
-        "required": ["displayName", "userPrincipalName", "accountEnabled", "passwordProfile"],
+        "required": [
+          "displayName",
+          "userPrincipalName",
+          "accountEnabled",
+          "passwordProfile"
+        ],
         "properties": {
           "displayName": {
             "type": "string",
@@ -622,7 +627,12 @@
       },
       "GroupInput": {
         "type": "object",
-        "required": ["displayName", "mailEnabled", "securityEnabled", "mailNickname"],
+        "required": [
+          "displayName",
+          "mailEnabled",
+          "securityEnabled",
+          "mailNickname"
+        ],
         "properties": {
           "displayName": {
             "type": "string",

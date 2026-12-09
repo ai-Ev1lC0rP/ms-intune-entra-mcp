@@ -5,15 +5,17 @@ This directory contains example scripts demonstrating how to use the MCP API.
 ## Setup
 
 1. Install dependencies
+
    ```
    # For Node.js examples
    npm install axios dotenv
-   
+
    # For Python examples
    pip install requests python-dotenv
    ```
 
 2. Create a `.env` file based on the `.env.example` template
+
    ```
    cp .env.example .env
    ```
@@ -28,6 +30,7 @@ This directory contains example scripts demonstrating how to use the MCP API.
 ### Node.js Client
 
 The `client.js` script demonstrates basic operations:
+
 - Checking MCP health
 - Listing users
 - Listing devices
@@ -48,11 +51,13 @@ python python_client.py
 ### Power Automate Flow
 
 The `power-automate-new-device-flow.json` file contains a Microsoft Power Automate flow definition that:
+
 1. Checks for new devices in Intune every hour
 2. Sends email notifications when new devices are enrolled
 3. Automatically applies a security configuration to non-compliant devices
 
 To use this flow:
+
 1. Import the JSON into Power Automate
 2. Update the HTTP connector URLs to point to your MCP server
 3. Configure the Office 365 Outlook connector to use your email account

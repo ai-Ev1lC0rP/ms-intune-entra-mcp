@@ -41,12 +41,14 @@ A Machine Callable Program (MCP) server for Microsoft Intune and Entra (Azure AD
 ### Setup and Configuration
 
 1. **Clone this repository**
+
    ```
    git clone https://github.com/ai-Ev1lC0rP/ms-intune-entra-mcp.git
    cd ms-intune-entra-mcp
    ```
 
 2. **Install dependencies**
+
    ```
    npm install
    ```
@@ -55,10 +57,13 @@ A Machine Callable Program (MCP) server for Microsoft Intune and Entra (Azure AD
    - Follow the instructions in the [docs/USAGE.md](docs/USAGE.md) file to create and configure an app registration with the necessary permissions
 
 4. **Configure environment variables**
+
    ```
    cp .env.example .env
    ```
+
    Edit the `.env` file with your app registration details:
+
    ```
    CLIENT_ID=your-client-id
    CLIENT_SECRET=your-client-secret
@@ -123,6 +128,7 @@ This MCP server follows a simple architecture:
 ## Development
 
 1. **Install development dependencies**
+
    ```
    npm install --include=dev
    ```
