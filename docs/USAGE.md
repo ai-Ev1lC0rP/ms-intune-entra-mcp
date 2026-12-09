@@ -60,22 +60,26 @@ Before using this MCP, you need:
 ### Local Deployment
 
 1. Clone the repository
+
    ```
    git clone https://github.com/ai-Ev1lC0rP/ms-intune-entra-mcp.git
    cd ms-intune-entra-mcp
    ```
 
 2. Install dependencies
+
    ```
    npm install
    ```
 
 3. Create a `.env` file using the `.env.example` template
+
    ```
    cp .env.example .env
    ```
 
 4. Edit the `.env` file with your app registration details
+
    ```
    CLIENT_ID=your-client-id
    CLIENT_SECRET=your-client-secret
@@ -91,12 +95,14 @@ Before using this MCP, you need:
 ### Docker Deployment
 
 1. Clone the repository
+
    ```
    git clone https://github.com/ai-Ev1lC0rP/ms-intune-entra-mcp.git
    cd ms-intune-entra-mcp
    ```
 
 2. Create a `.env` file using the `.env.example` template
+
    ```
    cp .env.example .env
    ```
