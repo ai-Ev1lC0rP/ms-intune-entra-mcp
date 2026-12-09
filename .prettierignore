@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+.next/
+.nuxt/
+.output/
+
+# Caches
+.cache/
+.npm/
+.eslintcache
+*.tsbuildinfo
+
+# Lockfiles
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lock
+bun.lockb
+
+# Vendored, generated, and minified
+vendor/
+third_party/
+**/*.min.js
+**/*.min.css
+**/*.min.json
+
+# Secrets and local env
+.env
+.env.*
+
+# Runtime artifacts
+logs/
+*.log
